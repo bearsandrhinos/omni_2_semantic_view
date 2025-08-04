@@ -1,4 +1,5 @@
 streamlit
 requests
 omni-python-sdk
-pyyaml 
+pyyaml
+pydantic 
